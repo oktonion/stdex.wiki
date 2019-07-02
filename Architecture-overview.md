@@ -2,7 +2,7 @@
 
 The library provide header files with standard names and '.hpp' equivalent names for each of the std library header that has C++ 11 features (functions, classes etc.). The core features like `countof` or `nullptr` implementation and compiler specific stuff is located in `core.h`.
 
-### How I use it
+### Usage recommendations
 Good call is to global include `stdex/core.h` in each of your source files and use `#include stdex/{standard header name}` where you require. 
 
 ### What to expect?
