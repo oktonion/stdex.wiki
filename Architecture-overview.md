@@ -18,5 +18,5 @@ On practice you may write `namespace std {using namespace stdex;}` and get whole
 
 ### How it works?
 
-The library heavily rely on SFINAE in compile time and a little bit on compiler-specific functions where there is no other approach. There is no undefined behaviour or compiler-specific hacks, only compile time template magic and some fallbacks for known compiler bugs and not-so-standard implementations of standard features.
+The library heavily rely on SFINAE in compile time and a little bit on compiler-specific functions if and only if there is no other approach. There is no undefined behaviour or compiler-specific hacks, only compile time template magic and some fallbacks for known compiler bugs and not-so-standard implementations of standard features.
 
