@@ -32,6 +32,7 @@
 
 * Borland C++ Builder 6.0 Updt4;
 * g++ 4.4.2, 4.4, 4.6;
+* qcc (just a wrapper around gcc)
 * g++ 4.8, 4.9, 5.0;
 * clang 3.5, 5.0;
 * clang-900.0.37 (Mac OS);
