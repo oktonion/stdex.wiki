@@ -10,5 +10,13 @@ Pretty utopia, right?
 
 You need C++ compiler with C++98 or later `std` library implementation. For `threads` and `atomics` I use POSIX threads implementation so your OS should provide it. For Windows you can use `pthread-win32` implementation of POSIX threads that is already included as subrepo in this library.
 
+## Supported platforms (that are tested)
+
+* Windows (from XP to 10)
+* Unix (any with `glibc` and `pthread`)
+* MacOS (any)
+* QNX 6.x.x
+* QNX 4 (partly)
+
 # Useful links
 - [README](https://github.com/oktonion/stdex/blob/master/README.md)
