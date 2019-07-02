@@ -4,4 +4,4 @@
   * [C++ Features support](https://github.com/oktonion/stdex/wiki/Features)
 * Architecture
   * [Overview](https://github.com/oktonion/stdex/wiki/Architecture-overview)
-  * [Implemented bits](https://github.com/oktonion/stdex/wiki/Architecture-overview)
+  * [Implemented bits](https://github.com/oktonion/stdex/wiki/Implemented-bits)
