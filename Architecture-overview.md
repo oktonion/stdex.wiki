@@ -22,6 +22,6 @@ The library heavily rely on SFINAE in compile time and a little bit on compiler-
 
 ### Why don't you just use Boost?
 
-Once again - because I can. I personally believe that Boost is great as whole platform/framework/C++ standard experimental field/research bench but not as standard library. It is bloated with hacks, compiler-specific macro, macros as general etc. Also it have poor support for QNX qcc and Borland C++ Builder 6.0 compilers. 
+Once again - because I can. I personally believe that Boost as whole platform/ framework/ C++ standard experimental field/ research bench/ you-name-it is great. But not as standard library. It is bloated with hacks, compiler-specific macro, macros as general etc. Also it have poor support for QNX qcc and Borland C++ Builder 6.0 compilers. 
 
 **stdex** on the other hand only aims to implement C++ 11 standard as close as possible on top of existing std library, without straight support from compiler, using no undefined behaviour hacks and minimum macros. I try to develop it clean and bloat-free, and I think it is possible.
