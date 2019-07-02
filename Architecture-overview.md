@@ -5,6 +5,16 @@ The library provide header files with standard names and '.hpp' equivalent names
 ### Usage recommendations
 Good call is to global include `stdex/core.h` in each of your source files and use `#include stdex/{standard header name}` where you require. 
 
+```cpp
+#include <stdex/core.h>
+
+int main()
+{
+    double *ptr = nullptr;
+    return 0;
+}
+```
+
 ### What to expect?
 
 All **stdex** classes, functions etc. are defined in `namespace stdex`, so you could not confuse it with `namespace std` stuff of your default standard library implementation. All C++11 standard macros (like `INTMAX_MAX`) are defined with prefix `STDEX_` (`STDEX_INTMAX_MAX` f.e.) for the same reason.
