@@ -24,9 +24,22 @@ All **stdex** classes, functions etc. are defined in `namespace stdex`, so you c
 
 You could write `namespace stdex {using namespace std;}` and get whole C++ 11 std library in `namespace stdex`. There should be no conflicts.
 
+```cpp
+#include <iostream>
+#include <stdex/string>
+
+namespace stdex {using namespace std;}
+
+int main()
+{
+    stdex::cout << stdex::to_string(10.f) << stdex::endl;
+    return 0;
+}
+```
+
 In practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There should be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you.
 
-### How it works?
+### How does it work?
 
 The library heavily rely on SFINAE in compile time and a little bit on compiler-specific functions if and only if there is no other approach. There is no undefined behaviour or compiler-specific hacks, only compile time template magic and some fallbacks for known compiler bugs and not-so-standard implementations of standard features.
 
