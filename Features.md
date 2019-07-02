@@ -1,4 +1,12 @@
-C++ features support status
+C++ 11 features support status
+
+### Language core
+
+- **nullptr** and `stdex::nullptr_t`
+- **static_assert** or `STATIC_ASSERT` macro
+- **stdex_char16_t** and **stdex_char32_t** (as equivalent to **char16_t**, **char32_t**)
+- **stdex_noexcept** (as partial equivalent to **noexcept**)
+- `stdex_assert` macro (as equivalent to `cassert` macro)
 
 ### Utilities library
 
