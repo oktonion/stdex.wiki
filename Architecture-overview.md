@@ -14,7 +14,7 @@ All **stdex** classes, functions etc. are defined in `namespace stdex`, so you c
 
 You could write `namespace stdex {using namespace std;}` and get whole C++ 11 std library in `namespace stdex`. There should be no conflicts.
 
-On practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There should be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you.
+In practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There should be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you.
 
 ### How it works?
 
