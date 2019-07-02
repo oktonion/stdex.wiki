@@ -8,7 +8,7 @@
 ### Windows (XP - 10)
 
 - `ntdll.lib` (Windows SDK/ Windows Kit)
-- [`pthread.lib`](https://github.com/oktonion/pthread-win32 "I'm using this implementation") (`pthread-win32` implementation is included in stdex library sources)
+- [`pthread.lib`](https://github.com/oktonion/pthread-win32 "I'm using this implementation") (`pthread-win32` implementation goes with stdex library sources as subrepo)
 
 ### Unix
 
