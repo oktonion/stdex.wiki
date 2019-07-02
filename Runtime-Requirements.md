@@ -14,6 +14,7 @@
 
 - `librt.lib`
 - `libpthread.lib`
+- `glibc` that is included in gcc by default
 
 ### QNX
 
