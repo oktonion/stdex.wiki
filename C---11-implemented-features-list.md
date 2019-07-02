@@ -1,4 +1,3 @@
-##C++ 11 implemented features list
 
 ### Utilities library
 
