@@ -6,3 +6,4 @@
 * Architecture
   * [Overview](https://github.com/oktonion/stdex/wiki/Architecture-overview)
   * [Implemented bits](https://github.com/oktonion/stdex/wiki/Implemented-bits)
+  * [Some code samples](https://github.com/oktonion/stdex/wiki/Simple-Examples)
