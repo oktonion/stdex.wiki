@@ -20,3 +20,8 @@ On practice you may write `namespace std {using namespace stdex;}` and get whole
 
 The library heavily rely on SFINAE in compile time and a little bit on compiler-specific functions if and only if there is no other approach. There is no undefined behaviour or compiler-specific hacks, only compile time template magic and some fallbacks for known compiler bugs and not-so-standard implementations of standard features.
 
+### Why don't you just use Boost?
+
+Once again - because I can. I personally believe that Boost is great as whole platform/framework/C++ standard experimental field/research bench but not as standard library. It is bloated with hacks, compiler-specific macro, macros as general etc. Also it have poor support for QNX qcc and Borland C++ Builder 6.0 compilers. 
+
+**stdex** on the other hand only aims to implement C++ 11 standard as close as possible on top of existing std library, without straight support from compiler, using no undefined behaviour hacks and minimum macros. I try to develop it clean and bloat-free, and I think it is possible.
