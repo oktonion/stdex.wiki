@@ -4,5 +4,5 @@ Good call is to global include `stdex/core.h` in each of your source files and u
 
 All **stdex** classes, functions etc. are defined in `namespace stdex`, so you could not confuse it with `namespace std` stuff of your default standard library implementation. 
 
-* If the type, class, function or macros is supported by your compiler default C++ standard library **stdex** will use it and just carefully define the same symbol in `namespace stdex`. 
+* If the type, class, function or macros is supported by your compiler default C++ standard library, **stdex** will use it and just carefully define the same symbol in `namespace stdex`. 
 * If the type, class, function or macros is not present or do not provide C++ 11 functionality **stdex** will define it's own implementation then.
