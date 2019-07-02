@@ -1,8 +1,18 @@
+## General info
+
 The library provide header files with standard names and '.hpp' equivalent names for each of the std library header that has C++ 11 features (functions, classes etc.). The core features like `countof` or `nullptr` implementation and compiler specific stuff is located in `core.h`.
 
+### How I use it
 Good call is to global include `stdex/core.h` in each of your source files and use `#include stdex/{standard header name}` where you require. 
+
+### What to expect?
 
 All **stdex** classes, functions etc. are defined in `namespace stdex`, so you could not confuse it with `namespace std` stuff of your default standard library implementation. 
 
 * If the type, class, function or macros is supported by your compiler default C++ standard library, **stdex** will use it and just carefully define the same symbol in `namespace stdex`. 
 * If the type, class, function or macros is not present or do not provide C++ 11 functionality **stdex** will define it's own implementation in `namespace stdex` then.
+
+### How it works?
+
+The library heavily rely on SFINAE in compile time and a little bit on compiler-specific functions where there is no other approach. There is no undefined behaviour or compiler-specific hacks, only compile time template magic and some fallbacks for known compiler bugs and not-so-standard implementations of standard features.
+
