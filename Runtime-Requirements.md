@@ -1,4 +1,4 @@
-## General
+## General requirements
 
 - Any C++ compiler with C++98 or later std library implemented
 - POSIX threads implementation if you want to use threads, mutex and so on
