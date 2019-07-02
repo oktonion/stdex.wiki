@@ -5,7 +5,7 @@
 #include <stdex/type_traits>
 
 template<class T>
-int some_function(T *val_ptr)
+int some_function(T *val_ptr) stdex_noexcept
 {
     // note that 2nd param of static_assert(STATIC_ASSERT) is not c-string
     static_assert(stdex::is_integral<T>::value == true, some_func_value_should_be_integral);
