@@ -67,3 +67,31 @@ int main()
               << "to_string: " << f_str5 << '\n';
 }
 ```
+
+### Threads
+
+```cpp
+#include <stdex/thread>
+#include <stdex/mutex>
+#include <stdex/condition_variable>
+ 
+stdex::condition_variable g_Condition;
+stdex::mutex g_Mutex;
+
+void call()
+{
+    stdex::unique_lock<stdex::mutex> lock(g_Mutex);
+    stdex::this_thread::sleep_for(stdex::chrono::seconds(5));
+    stdex::notify_all_at_thread_exit(g_Condition, lock); 
+    // lock is 'moved' there as standard requires and is no longer valid
+}
+
+int main()
+{
+    stdex::thread callThread(call);
+    callThread.detach();
+    stdex::unique_lock<stdex::mutex> lock(g_Mutex);
+    g_Condition.wait(lock);
+
+    return 0;
+}
