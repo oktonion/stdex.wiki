@@ -37,6 +37,25 @@ int main()
 }
 ```
 
+this will work pretty with namespace aliasing too:
+
+```cpp
+#include <iostream>
+#include <stdex/string>
+
+namespace stdex {using namespace std;}
+
+int main()
+{
+    namespace std = stdex; // creating a local alias, C++ standard approves
+
+    //C++98(std)   C++11(stdex)         C++98(std)
+    std::cout << std::to_string(10.f) << std::endl;
+    std::cout << std::stol("4242424") << std::endl;
+    return 0;
+}
+```
+
 In practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There should be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you.
 
 ### How does it work?
