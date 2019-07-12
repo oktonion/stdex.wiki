@@ -19,6 +19,7 @@ You need C++ compiler with C++98 or later `std` library implementation. For `thr
 * QNX 4 (partly)
 
 # Useful links
+- [Usage example](https://github.com/oktonion/stdex/wiki/Architecture-overview#what-to-expect)
 - [README](https://github.com/oktonion/stdex/blob/master/README.md)
 - [Runtime Requirements](https://github.com/oktonion/stdex/wiki/Runtime-Requirements)
 - [General structure and usage info](https://github.com/oktonion/stdex/wiki/Architecture-overview)
