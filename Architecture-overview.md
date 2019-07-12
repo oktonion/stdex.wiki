@@ -56,7 +56,7 @@ int main()
 }
 ```
 
-On practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There should be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you.
+On practice you may write `namespace std {using namespace stdex;}` and get whole C++ 11 std library in `namespace std`. There may be no conflicts as well however it is not welcomed by standard to include your stuff in `namespace std`. So it is up to you but I recommend to use local namespace alias `namespace std = stdex` as a safe alternative.
 
 ### How does it work?
 
