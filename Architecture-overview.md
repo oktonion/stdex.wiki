@@ -20,7 +20,7 @@ int main()
 All **stdex** classes, functions etc. are defined in `namespace stdex`, so you could not confuse it with `namespace std` stuff of your default standard library implementation. All C++11 standard macros (like `INTMAX_MAX`) are defined with prefix `STDEX_` (`STDEX_INTMAX_MAX` f.e.) for the same reason.
 
 * If the type, class, function or macros is supported by your compiler default C++ standard library, **stdex** will use it and just carefully define the same symbol in `namespace stdex`. 
-* If the type, class, function or macros is not present or do not provide C++ 11 functionality **stdex** will define it's own implementation in `namespace stdex` then.
+* If the type, class, function or macros is not present or do not provide C++ 11 functionality **stdex** will define its own implementation in `namespace stdex` then.
 
 You could write `namespace stdex {using namespace std;}` and get whole C++ 11 std library in `namespace stdex`. There should be no conflicts.
 
